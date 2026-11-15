@@ -18,7 +18,7 @@
 <meta name="theme-color" content="#1F3D2B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght,SOFT@9..144,100..900,0..100&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
 <style>
   :root {
     --green: #1E5631;
@@ -33,8 +33,8 @@
     --line: rgba(30, 86, 49, 0.25);
     --dash: rgba(30, 86, 49, 0.3);
     --placeholder: #E3E8DE;
-    --serif: 'Source Serif 4', Georgia, serif;
-    --mono: 'IBM Plex Mono', ui-monospace, monospace;
+    --serif: 'Playfair', Georgia, serif;
+    --mono: 'Playfair', Georgia, serif;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 72px; }
@@ -56,7 +56,7 @@
   a { color: var(--green); text-decoration: underline; text-decoration-color: rgba(30,86,49,0.35); text-underline-offset: 3px; text-decoration-thickness: 1px; }
   a:hover { color: var(--green-dark); text-decoration-color: var(--green-dark); }
   h1, h2, h3 { margin: 0; font-weight: 600; }
-  h1, h2, .brand { font-family: 'Fraunces', var(--serif); font-weight: 800; font-variation-settings: "SOFT" 100; letter-spacing: -0.005em; }
+  h1, h2, .brand { font-family: var(--serif); font-weight: 600; letter-spacing: -0.005em; }
   p { margin: 0; }
   .mono { font-family: var(--mono); }
 
@@ -86,7 +86,7 @@
   /* Sections */
   .panel { background: var(--card); border-radius: 20px; padding: 36px 36px 40px; display: flex; flex-wrap: wrap; gap: 16px 40px; box-shadow: 0 12px 32px rgba(0,0,0,0.22); }
   .panel-head { flex: 1 1 160px; max-width: 200px; }
-  .panel-head .num { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: var(--green); color: var(--cream); font-family: 'Fraunces', var(--serif); font-weight: 800; font-size: 16px; line-height: 1; font-variation-settings: "SOFT" 100; transform: rotate(-6deg); box-shadow: 0 4px 10px rgba(30,86,49,0.25); }
+  .panel-head .num { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: var(--green); color: var(--cream); font-family: var(--serif); font-weight: 600; font-size: 16px; line-height: 1; transform: rotate(-6deg); box-shadow: 0 4px 10px rgba(30,86,49,0.25); }
   .panel-head h2 { margin-top: 12px !important; }
   .panel-head h2 { margin-top: 4px; font-size: 26px; line-height: 1.2; }
   .panel-body { flex: 999 1 420px; min-width: 0; }
@@ -128,7 +128,7 @@
   .proj .thumb { border-radius: 14px; border: 0; aspect-ratio: 16 / 10; }
   .proj h3 { margin-top: 6px; font-size: 20px; }
   .thumb-text { background: var(--green) !important; color: var(--cream); display: flex; align-items: flex-end; padding: 20px; }
-  .thumb-text span { font-family: 'Fraunces', var(--serif); font-weight: 800; font-variation-settings: "SOFT" 100; font-size: 22px; line-height: 1.15; }
+  .thumb-text span { font-family: var(--serif); font-weight: 600; font-size: 22px; line-height: 1.15; }
   .proj p { font-size: 16px; color: var(--body); }
   .proj a { font-family: var(--mono); font-size: 13px; }
 
@@ -225,7 +225,7 @@
   .pills li { padding: 8px 16px; border-radius: 999px; background: #E3EDE0; color: var(--green-dark); font-size: 15px; font-weight: 600; }
   /* CPR stat tile */
   .stat-tile { background: var(--green) !important; color: var(--cream); display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 24px 28px; box-sizing: border-box; }
-  .stat-big { font-family: 'Fraunces', var(--serif); font-weight: 800; font-variation-settings: "SOFT" 100; font-size: 64px; line-height: 1; }
+  .stat-big { font-family: var(--serif); font-weight: 600; font-size: 64px; line-height: 1; }
   .stat-cap { font-size: 15px; color: #CFE0D2; max-width: 280px; }
   .stat-bar { display: block; height: 10px; border-radius: 99px; background: rgba(241,239,228,0.18); overflow: hidden; margin-top: 6px; }
   .stat-bar span { display: block; height: 100%; background: var(--cream); border-radius: 99px; }
@@ -261,7 +261,7 @@
   .bar { height: 12px; border-radius: 99px; background: rgba(241,239,228,0.15); overflow: hidden; }
   .bar span { display: block; height: 100%; width: 3%; border-radius: 99px; background: #9FD3A8; transition: width 0.9s cubic-bezier(.2,.8,.2,1); }
   .guess { margin-top: 16px; min-height: 26px; font-size: 18px; }
-  .guess b { font-family: 'Fraunces', var(--serif); font-weight: 800; font-variation-settings: "SOFT" 100; }
+  .guess b { font-family: var(--serif); font-weight: 600; }
   .demo-note { margin-top: 12px; font-size: 13px; color: var(--muted); line-height: 1.5; }
   @media (prefers-reduced-motion: reduce) { .laddoo.hop { animation: none; } .puff { display: none; } .bar span { transition: none; } }
   /* Print / Save as PDF */
@@ -372,7 +372,7 @@
       <article class="proj">
         <img class="thumb top" src="img/high-school-cpr-familiarity-study-survey-bc522048.jpg" alt="High School CPR Familiarity Study survey" loading="lazy" decoding="async">
         <h3>CPR Training Access Study</h3>
-        <p>A survey of 379 Central Ohio high school students on how prepared they feel to perform CPR.</p>
+        <p>A survey of 379 Central Ohio high school students on how prepared they feel to perform CPR, and a follow-up analysis of out-of-hospital cardiac death in Appalachian and lower-income Ohio counties, accepted in <i>Resuscitation Plus</i>.</p>
         <div class="proj-links"><a class="proj-link" href="https://doi.org/10.1016/j.resplu.2026.101527" target="_blank" rel="noopener">Read the paper →</a></div>
       </article>
       <article class="proj">
@@ -421,6 +421,7 @@
           <h3>Publications</h3>
         <ul class="pubs">
           <li><span class="pub-role">1st author</span><span class="pub-venue"><i>Resuscitation Plus</i> (2026)</span><span class="pub-status"><a href="https://doi.org/10.1016/j.resplu.2026.101527">DOI</a></span></li>
+          <li><span class="pub-role">1st author</span><span class="pub-venue"><i>Resuscitation Plus</i></span><span class="pub-status">Accepted</span></li>
           <li><span class="pub-role">1st author</span><span class="pub-venue"><i>Sensors</i> (2026)</span><span class="pub-status"><a href="https://www.mdpi.com/1424-8220/26/20/6645">DOI</a></span></li>
           <li><span class="pub-role">1st author</span><span class="pub-venue">IEEE SoutheastCon 2027, to appear in IEEE Xplore</span><span class="pub-status"><a href="/research/southeastcon-2027" target="_blank" rel="noopener">Accepted · Oral</a></span></li>
           <li><span class="pub-role">1st author</span><span class="pub-venue">SSRN preprint</span><span class="pub-status"><a href="https://doi.org/10.2139/ssrn.7445780">DOI</a></span></li>
@@ -430,7 +431,8 @@
         <div class="pub-group">
           <h3>In Review</h3>
         <ul class="pubs">
-          <li><span class="pub-role">Co-author</span><span class="pub-venue"><i>npj Precision Oncology</i></span><span class="pub-status">In review</span></li>
+          <li><span class="pub-role">1st author</span><span class="pub-venue"><i>Journal of Cancer Policy</i></span><span class="pub-status">In review</span></li>
+          <li><span class="pub-role">Co-author</span><span class="pub-venue">AACR Annual Meeting 2027</span><span class="pub-status">In review</span></li>
           <li><span class="pub-role">Co-author</span><span class="pub-venue"><i>The R Journal</i></span><span class="pub-status">In review</span></li>
         </ul>
         </div>
