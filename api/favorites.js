@@ -1,12 +1,12 @@
 // Returns Tharun's hand-picked songs with real Spotify covers and links.
 // Each pick is looked up with Spotify search; `must` keeps the right recording.
 const PICKS = [
-  { name: 'Why This Kolaveri Di', artists: 'Anirudh Ravichander, Dhanush', q: 'track:"Why This Kolaveri Di" artist:Anirudh', must: 'anirudh' },
-  { name: "Devil's Trill Sonata", artists: 'Tartini · David Oistrakh, Lev Oborin', q: "Tartini Devil's Trill Oistrakh Oborin", must: 'oistrakh' },
   { name: 'Daydreaming', artists: 'Radiohead', q: 'track:Daydreaming artist:Radiohead', must: 'radiohead' },
+  { name: "Devil's Trill Sonata", artists: 'Tartini · David Oistrakh, Lev Oborin', q: "Tartini Devil's Trill Oistrakh Oborin", must: 'oistrakh' },
   { name: 'New Person, Same Old Mistakes', artists: 'Tame Impala', q: 'track:"New Person, Same Old Mistakes" artist:"Tame Impala"', must: 'tame impala' },
+  { name: 'Sunflower', artists: 'Post Malone, Swae Lee', q: 'track:Sunflower artist:"Post Malone"', must: 'spider-verse' },
   { name: "we can't be friends", artists: 'Ariana Grande', q: 'track:"we can\'t be friends" artist:"Ariana Grande"', must: 'ariana grande' },
-  { name: 'Candy Paint', artists: 'Post Malone', q: 'track:"Candy Paint" artist:"Post Malone"', must: 'post malone' },
+  { name: 'Why This Kolaveri Di', artists: 'Anirudh Ravichander, Dhanush', q: 'track:"Why This Kolaveri Di" artist:Anirudh', must: 'anirudh' },
 ];
 
 async function token() {
